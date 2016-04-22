@@ -4,7 +4,7 @@
 Um die Startseite mit Informationen zu füllen kann über den Menüpunkt „Teaser“
 eingestellt werden welche Reisen auf folgenden Seiten angezeigt werden sollen.
 
-
+![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/teaser-icon.png)
 
 Der Haken hinter einer Reise gibt dabei an, ob die Reise angezeigt werden soll. Die Reihenfolge gibt die Reihenfolge auf der Startseite an. 
 
@@ -21,6 +21,8 @@ Sollte es passieren, dass versucht wird, über diese Grenzen hinaus Teaser anzei
 
 Wie auch auf der Startseite müssen hier Gruppenreisen über den Menüpunkt „Teaser“
 ausgewählt werden. Damit Reisen hier unter Gruppenreisen angezeigt werden, muss eine Reise als Gruppenreise in der Reisebearbeitung  definiert werden.
+
+![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/teaser-icon.png)
 
 Es werden maximal 9 Gruppenreisen gleichzeitig dargestellt. Sollten mehr Gruppenreisen als Teaser markiert, wird unter den Gruppenreisen eine Pagination Bar angezeigt.
 
