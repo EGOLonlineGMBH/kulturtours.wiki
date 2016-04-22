@@ -4,10 +4,8 @@
 
 ![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/index.png)
 
-Um die Startseite mit Informationen zu füllen kann über den Menüpunkt „Teaser“
+Um die Startseite mit Informationen zu füllen kann über den Menüpunkt [Teaser](http://backoffice.kulturtours.de/teaser)
 eingestellt werden welche Reisen auf folgenden Seiten angezeigt werden sollen.
-
-![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/teaser-icon.png)
 
 Der Haken hinter einer Reise gibt dabei an, ob die Reise angezeigt werden soll. Die Reihenfolge gibt die Reihenfolge auf der Startseite an. 
 
