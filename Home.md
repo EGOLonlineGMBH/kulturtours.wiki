@@ -1,6 +1,9 @@
 # Welcome to the kulturtours wiki!
 
 ## Startseite
+
+![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/index.png)
+
 Um die Startseite mit Informationen zu füllen kann über den Menüpunkt „Teaser“
 eingestellt werden welche Reisen auf folgenden Seiten angezeigt werden sollen.
 
