@@ -1,8 +1,10 @@
 # Welcome to the kulturtours wiki!
 
 ## Startseite
-Um die Startseite mit Informationen zu füllen kann über den Menüpunkt „Teaser“ 
+Um die Startseite mit Informationen zu füllen kann über den Menüpunkt „Teaser“
 eingestellt werden welche Reisen auf folgenden Seiten angezeigt werden sollen.
+
+
 
 Der Haken hinter einer Reise gibt dabei an, ob die Reise angezeigt werden soll. Die Reihenfolge gibt die Reihenfolge auf der Startseite an. 
 
