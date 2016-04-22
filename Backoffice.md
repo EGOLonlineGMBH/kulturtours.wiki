@@ -3,7 +3,7 @@
 ## Navigation
 
 ### Dashboard
-Das Dashboard ist die Startseite und bittet Überblick über die wichtigsten Funktionen des Backoffices.
+Das Dashboard ist die Startseite und bietet Überblick über die wichtigsten Funktionen des Backoffices.
 
 ### Reisen
 Verwaltung der Reisen
