@@ -1,4 +1,4 @@
-# Welcome to the kulturtours wiki!
+# Kulturtours Wiki!
 
 ## Startseite
 
