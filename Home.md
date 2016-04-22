@@ -18,16 +18,14 @@ Die Anzahl der Reisen in den Einzelnen Bereichen ist begrenzt.
 + Individualreisen		3
 + Weitere Beiliebte Reisen 	3
 
-Sollte es passieren, dass versucht wird, über diese Grenzen hinaus Teaser anzeigen zu lassen hat dies keine Auswirkung auf die Darstellung.
+Sollte es passieren, dass versucht wird, über diese Grenzen hinaus [Teaser](http://backoffice.kulturtours.de/teaser) anzeigen zu lassen hat dies keine Auswirkung auf die Darstellung.
 
 ## Gruppenreisen 
 
-Wie auch auf der Startseite müssen hier Gruppenreisen über den Menüpunkt „Teaser“
+Wie auch auf der Startseite müssen hier Gruppenreisen über den Menüpunkt [Teaser](http://backoffice.kulturtours.de/teaser)
 ausgewählt werden. Damit Reisen hier unter Gruppenreisen angezeigt werden, muss eine Reise als Gruppenreise in der Reisebearbeitung  definiert werden.
 
-![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/teaser-icon.png)
-
-Es werden maximal 9 Gruppenreisen gleichzeitig dargestellt. Sollten mehr Gruppenreisen als Teaser markiert, wird unter den Gruppenreisen eine Pagination Bar angezeigt.
+Es werden maximal 9 Gruppenreisen gleichzeitig dargestellt. Sollten mehr Gruppenreisen als [Teaser](http://backoffice.kulturtours.de/teaser) markiert, wird unter den Gruppenreisen eine Pagination Bar angezeigt.
 
 ## Individualreisen
 
