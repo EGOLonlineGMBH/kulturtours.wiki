@@ -26,6 +26,10 @@ Hier werden die Teilnehmer der Reise angezeigt. Bezahl ein Teilnehmer seine Reis
 ## Todos
 Wird an Todo angelegt erscheint er in der Todoliste. Dieses Todo kann abgehakt oder entfernt werden.
 
+Sollten sich Todos für viele Buchungen wiederholen, können Todos unter [Zahlungseinstellungen](http://reisen.app/payment/settings) vordefiniert werden.
+
+Mit einem Klick auf _Todos importieren_ werden diese Todos importiert.
+
 ## Zahlungsverlauf
 Im Zahlungsverlauf werden manuelle und automatische Zahlungsvorgänge tabellarisch dargestellt. 
 ### Manuelle Zahlung
