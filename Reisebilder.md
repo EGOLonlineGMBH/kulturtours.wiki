@@ -10,9 +10,9 @@ Bilder für eine Reise können in der  [Reiseadministration](http://reisen.app/t
 
 Hochgeladene Bilder können in verschiedenen Bereichen dargestellt werden. 
 
-+ Teaser (~1200 px Breite)
-+ Teaser I (960x960 px)
-+ Teaser II (960x540 px)
++ Teaser (1200x700 px Breite)
++ Teaser I (560x420 px)
++ Teaser II (774x486 px)
 + Vorspann (Galerie)
 + Einleitung (Galerie) 
 + Reiseverlauf (Galerie)
