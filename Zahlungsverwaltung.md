@@ -21,7 +21,7 @@ Hier werden die Teilnehmer der Reise angezeigt. Bezahl ein Teilnehmer seine Reis
 Wird an Todo angelegt erscheint er in der Todoliste. Dieses Todo kann abgehakt oder entfernt werden.
 
 ## Zahlungsverlauf
-Im Zahlungsverlauf werden manuelle und automatische Zahlungsvorgänge tabelarisch dargestellt. 
+Im Zahlungsverlauf werden manuelle und automatische Zahlungsvorgänge tabellarisch dargestellt. 
 ### Manuelle Zahlung
 ![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/zahlungsverlauf.png)
 
@@ -29,3 +29,10 @@ Im Zahlungsverlauf werden manuelle und automatische Zahlungsvorgänge tabelarisc
 
 ### Automatische Zahlung
 Wird ein Teilnehmer über [Teilnehmer](#teilnehmer) als Bezahl markiert die Zahlung automatisch im Zahlungsverlauf auf.
+
+## Erinnerungen
+![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/erinnerungen.png)
+
+Über die Eingabemaske können Erinnerungen zu dieser Reise angelegt werden. Dazu muss ein Empfänger (E-Mail Adresse), ein Datum und eine Text inklusive Titel eingetragen werden. Am Tag des eingetragenen Datums wird eine E-Mail an den Empfänger mit der Nachricht geschickt.
+
+Erinnerungen tauchen in einer Liste auf und können wieder gelöscht werden.
