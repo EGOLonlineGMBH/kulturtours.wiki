@@ -28,5 +28,4 @@ Im Zahlungsverlauf werden manuelle und automatische Zahlungsvorgänge tabelarisc
 Über die Eingabemaske kann eine individuelle Zahlung erstellt werden. 
 
 ### Automatische Zahlung
-Wird ein Teilnehmer über [Teilnehmer](#Teilnehmer) als Bezahl markiert die Zahlung automatisch im Zahlungsverlauf auf.
-
+Wird ein Teilnehmer über [Teilnehmer](#teilnehmer) als Bezahl markiert die Zahlung automatisch im Zahlungsverlauf auf.
