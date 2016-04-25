@@ -15,7 +15,7 @@ Folgende Informationen werden hier angezeigt:
 + Vertriespartner
 
 ## Teilnehmer
-Hier werden die Teilnehmer der Reise angezeigt. Bezahl ein Teilnehmer seine Reise, muss dies über den Haken hinter dem reisenden vermerkt werden. Dabei wird diese Teilnehmer als _bezahlt_ markiert. Dieser Schritt kann über den [Zahlungsverlauf]() rückgängig gemacht werden.
+Hier werden die Teilnehmer der Reise angezeigt. Bezahl ein Teilnehmer seine Reise, muss dies über den Haken hinter dem reisenden vermerkt werden. Dabei wird diese Teilnehmer als _bezahlt_ markiert. Dieser Schritt kann über den [Zahlungsverlauf](#zahlungsverlauf) rückgängig gemacht werden.
 
 ## Todos
 Wird an Todo angelegt erscheint er in der Todoliste. Dieses Todo kann abgehakt oder entfernt werden.
