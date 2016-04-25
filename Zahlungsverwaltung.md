@@ -1,4 +1,10 @@
 # Zahlungsverwaltung
+
++ [Buchungsdetails](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Zahlungsverwaltung#buchungsdetails)
++ [Teilnehmer](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Zahlungsverwaltung#teilnehmer)
++ [Todos](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Zahlungsverwaltung#todos)
++ [Erinnerungen](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Zahlungsverwaltung#erinnerungen)
+
 Die Zahlungsverwaltung kann über die Optionen in den Buchungsdetails eingesehen werden.
 
 ![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/buchung-option.jpg)
