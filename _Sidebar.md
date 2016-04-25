@@ -1,4 +1,6 @@
 + [Home](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Home)
 + [Einrichtung der Startseite, Gruppenreise und Individualreise](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Ersteinrichtung)
 + [Reisebilder](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Reisebilder)
++ [Buchungen](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Buchungen)
++ [Zahlungsverwaltung](https://github.com/EGOLonlineGMBH/kulturtours/wiki/Zahlungsverwaltung)
 + [Todos](https://github.com/EGOLonlineGMBH/kulturtours/wiki/todos)
