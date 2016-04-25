@@ -21,4 +21,4 @@ Hochgeladene Bilder können in verschiedenen Bereichen dargestellt werden.
 
 Galeriebilder besitzen keine Größenvorgaben.
 
-Bei allen Bildern sollte beachtetet werden, dass die bereits ihrer **geplanten Verwendung entsprechend hochgeladen werden sollte**, da es bei der Darstellung ansonsten zu Verzerrungen kommen kann.
+Bei allen Bildern sollte beachtetet werden, dass die bereits ihrer **geplanten Verwendung entsprechend hochgeladen werden sollte**, da es bei der Darstellung ansonsten zu Verzerrungen kommen kann. Außerdem sollten die Bilder Weboptimiert abgespeichert werden um dem Nutzer später längere Ladezeiten zu ersparen.
