@@ -1,0 +1,24 @@
+# Reisebilder
+
+## Upload
+
+Bilder für eine Reise können in der  [Reiseadministration](http://reisen.app/trip/1/edit) über _Weitere Optionen_ > _Bilder hochladen_ hochgeladen werden. 
+
+![](https://github.com/EGOLonlineGMBH/kulturtours/blob/gh-pages/images/reisen-weiter-optionen.png)
+
+## Varianten
+
+Hochgeladene Bilder können in verschiedenen Bereichen dargestellt werden. 
+
++ Teaser (~1200 px Breite)
++ Teaser I (960x960 px)
++ Teaser II (960x540 px)
++ Vorspann (Galerie)
++ Einleitung (Galerie) 
++ Reiseverlauf (Galerie)
++ Hotelauswahl (Galerie)
++ Leistungen (Galerie)
+
+Galeriebilder besitzen keine Größenvorgaben.
+
+Bei allen Bildern sollte beachtetet werden, dass die bereits ihrer **geplanten Verwendung entsprechend hochgeladen werden sollte**, da es bei der Darstellung ansonsten zu Verzerrungen kommen kann.
